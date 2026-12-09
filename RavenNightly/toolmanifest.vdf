@@ -1,0 +1,7 @@
+"manifest"
+{
+  "version" "nightly"
+  "commandline" "/wrapper.sh %verb%"
+  "use_sessions" "1"
+  "compatmanager_layer_name" "raven"
+}
